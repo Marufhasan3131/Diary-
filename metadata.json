@@ -1,0 +1,7 @@
+{
+  "name": "Diary",
+  "description": "A high-end, glassmorphism-inspired diary and notepad app with sketching capabilities, rich text editing, and secure PIN protection.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
